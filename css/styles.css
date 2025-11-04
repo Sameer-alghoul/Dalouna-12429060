@@ -1,0 +1,396 @@
+/* 
+ css/styles.css 
+ Student Name: Sameer firas al ghoul
+ Student Id: 12429060
+*/
+
+:root {
+  --bg: #faf7f2;
+  --text: hwb(0 12% 88%);
+  --muted: #6b6b6b;
+  --brand: #216869;
+  --brand-2: #49a078;
+  --card: #ffffff;
+  --border: #e9e3db;
+}
+
+body {
+  margin: 0;
+  font-family: "Rubik", sans-serif, -apple-system, Segoe UI, Roboto, Helvetica,
+    Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+.navbar .container {
+  font-size: 1.1rem;
+  font-weight: 700;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  margin-left: 80px;
+}
+.navbar .navbar_brand {
+  color: var(--brand);
+  font-weight: 900;
+}
+.navbar_list {
+  list-style-type: none; 
+  margin: 0px; 
+  padding: 0; 
+  display: flex; 
+  gap: 1rem; 
+}
+.navbar_list .nav-item .nav-link {
+  color: var(--brand);
+  font-weight: 700;
+  margin-right: 15px;
+  position: relative;
+}
+.container {
+  width: 75%;
+}
+
+#home .hero {
+  background-image: url("../images/bg.jpg");
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  height: 600px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.hero-overlay {
+  text-align: center;
+  height: 270px;
+  margin-top: 10px;
+}
+.hero-white-colored {
+  color: white;
+  text-align: center;
+  margin: 10px;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+.hero p {
+  width: 630px;
+  margin-bottom: 20px;
+}
+.hero-Mediterranean-btn {
+  background-color: var(--brand-2);
+  color: var(--text);
+  border-radius: 15px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  width: 270px;
+  height: 34px;
+  font-weight: 700;
+}
+.hero-Menu-btn {
+  background-color: var(--brand);
+  border-radius: 25px;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  width: 120px;
+  height: 50px;
+  font-weight: 700;
+}
+#about {
+  display: flex;
+  justify-content: center;
+}
+#about .card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 0 30px 20px 20px;
+  max-width: 660px;
+  margin: 0 30px 40px 0;
+  text-align: start;
+}
+#about .card h2 {
+  font-size: x-large;
+  margin-bottom: 10px;
+  font-weight: 900;
+}
+.card .normal-paraghraph {
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.5;
+  width: 450px;
+}
+.card .muted-paraghraph {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 10px;
+  width: 450px;
+}
+
+.tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.tag {
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.7rem;
+  color: var(--text);
+}
+
+.menu {
+  width: 75%;
+  background-color: var(--bg);
+  padding: 4rem 2rem;
+  margin-left: 214px;
+}
+
+.menu-title {
+  text-align: left;
+  color: var(--text);
+  font-size: 1.8rem;
+  font-weight: 900;
+  margin-bottom: 1.4rem;
+}
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.3rem;
+}
+
+.menu-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 0.5rem 1.5rem 2.3rem 1.5rem;
+  flex: 1 1 300px;
+  max-width: 300px;
+}
+
+.menu-category {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-name {
+  color: var(--text);
+  margin: 0 2.6rem 0 0;
+  font-weight: 800;
+}
+
+.menu-price {
+  font-weight: 800;
+  color: var(--brand);
+}
+
+.menu-desc {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0 0 0.8rem 0;
+  border-bottom: 1px dotted var(--border);
+  padding-bottom: 0.8rem;
+  width: 240px;
+}
+.menu-card .menu-desc:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+.menu .menu-note {
+  font-size: 0.8rem;
+  font-weight: 550;
+  color: var(--muted);
+  margin-top: 3px;
+}
+#hours {
+  display: flex;
+  align-items: stretch;
+  margin-left: 230px;
+}
+#hours .card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 0 30px 20px 20px;
+  max-width: 470px;
+  margin: 0 0 40px 20px;
+  text-align: start;
+  flex-direction: column;
+  flex: 1; /* each takes equal width */
+  display: flex;
+}
+#hours .card h2 {
+  font-size: x-large;
+  margin-bottom: 5px;
+  font-weight: 900;
+}
+#hours .card .hours-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  border-bottom: 1px dotted var(--border);
+}
+/* === NAVIGATION LINKS === */
+.navbar_list .nav-item .nav-link {
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  position: relative;
+}
+
+.navbar_list .nav-item .nav-link:hover,
+.navbar_list .nav-item .nav-link:focus {
+  color: var(--brand-2);
+  outline: none;
+}
+
+.navbar_list .nav-item .nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: var(--brand-2);
+  transition: width 0.3s ease;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.navbar_list .nav-item .nav-link:hover::after,
+.navbar_list .nav-item .nav-link:focus::after {
+  width: 100%;
+}
+
+/* === HERO CTA BUTTONS === */
+.hero-Mediterranean-btn,
+.hero-Menu-btn {
+  transition: all 0.3s ease;
+}
+
+.hero-Mediterranean-btn:hover,
+.hero-Mediterranean-btn:focus {
+  background-color: var(--brand);
+  color: #fff;
+  cursor: pointer;
+  outline: none;
+}
+
+.hero-Menu-btn:hover,
+.hero-Menu-btn:focus {
+  background-color: var(--brand-2);
+  color: #fff;
+  cursor: pointer;
+  outline: none;
+}
+
+.normal-paraghraph .mobile {
+  font-style: bold;
+  font-weight: 900;
+}
+.normal-paraghraph .email {
+  color: var(--brand);
+}
+#find-us {
+  display: flex;
+  align-items: stretch; 
+  margin-left: 230px;
+}
+#find-us .card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 0 30px 20px 20px;
+  max-width: 470px;
+  margin: 0 0 40px 20px;
+  text-align: start;
+  flex-direction: column;
+  flex: 1; 
+  display: flex;
+  height: 237px;
+}
+#find-us .card h2 {
+  font-size: x-large;
+  font-weight: 900;
+}
+#find-us .card .muted-paraghraph {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 10px;
+  width: 450px;
+}
+/* Map card fix */
+.map-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding-bottom: 21px;
+  max-width: 520px;
+  margin: 0 0 40px 20px;
+  text-align: start;
+  flex-direction: column;
+  flex: 1; 
+  display: flex;
+  height: 237px;
+  overflow: hidden; 
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+}
+.site-footer {
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  text-align: center;
+  padding: 10px 0;
+  color: var(--muted);
+  font-weight: 500;
+}
+.footer-student-name {
+  color: var(--brand);
+}
+/* Responsive layout */
+@media (max-width: 768px) {
+  #find-us {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  #find-us .card,
+  #find-us .map-card {
+    width: 100%;
+  }
+.card{
+      flex-direction: column;
+      max-width: 100%;
+}
+ 
+}
